@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-02",
+ "answer": {
+  "name": "Manta",
+  "park": "SeaWorld Orlando",
+  "page": "Manta (SeaWorld Orlando)"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "Standing 140 feet tall, this high-flying coaster reaches speeds of up to 56 mph and flips riders through 4 inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "Designed and built by Swiss manufacturer B&M, this attraction welcomed its very first riders in 2009."
+  },
+  {
+   "kind": "park",
+   "text": "Thrill-seekers can experience this attraction in the sunshine state of Florida."
+  },
+  {
+   "kind": "fact",
+   "text": "During its circuit, the train swoops right above a body of water while hidden water jets spray upward to simulate the train actually hitting the surface."
+  },
+  {
+   "kind": "name",
+   "text": "The attraction takes its name from a massive sea creature known for gliding gracefully through seawater."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"140 ft\", \"speed\": \"56 mph\", \"inversions\": 4"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"B&M\", \"year\": 2009"
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Manta is a steel flying roller coaster at SeaWorld Orlando in Orlando, Florida."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "The train then drops to a point just above a body of water, at the same time making a 270-degree right turn, where water jets spray up near the train to simulate the effect of the train actually hitting the water."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "It is designed to resemble the way manta rays glide through seawater."
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Manta (SeaWorld Orlando)",
+    "url": "https://en.wikipedia.org/wiki/Manta_%28SeaWorld_Orlando%29"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Manta (SeaWorld Orlando)",
+    "url": "https://coasterpedia.net/wiki/Manta_%28SeaWorld_Orlando%29"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "adQLa6HJINKmjdoP7b7CoQM",
+  "generated_at": "2026-11-29T07:33:15+00:00"
+ }
+}
