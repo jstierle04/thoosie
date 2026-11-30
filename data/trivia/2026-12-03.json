@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-03",
+ "answer": {
+  "name": "Wildcat",
+  "park": "Frontier City",
+  "page": "Wildcat (Frontier City)"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "Standing 75 feet tall, this coaster hits a top speed of 46 mph and features zero inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "Manufactured by National Amusement Devices, this coaster opened at its current home in 1991."
+  },
+  {
+   "kind": "park",
+   "text": "You can find this roller coaster operating in the state of Oklahoma."
+  },
+  {
+   "kind": "fact",
+   "text": "This wooden roller coaster is a classic thrill ride at Frontier City."
+  },
+  {
+   "kind": "name",
+   "text": "The ride shares its name with a fierce, untamed feline."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"75 ft\", \"speed\": \"46 mph\", \"inversions\": 0,"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"National Amusement Devices\", \"year\": 1991,"
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "'''Wildcat''' is a [[wooden]] [[Hybrid roller coaster|hybrid]] [[roller coaster]] built by American firm [[International Amusement Devices|National Amusement Devices]] currently located at [[Frontier City]] in Oklahoma City, Oklahoma, USA."
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "'''Wildcat''' is a [[wooden]] [[Hybrid roller coaster|hybrid]] [[roller coaster]] built by American firm [[International Amusement Devices|National Amusement Devices]] currently located at [[Frontier City]] in Oklahoma City, Oklahoma, USA."
+   },
+   {
+    "source": "stats",
+    "quote": "\"name\": \"Wildcat\","
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Wildcat (Lake Compounce)",
+    "url": "https://en.wikipedia.org/wiki/Wildcat_%28Lake_Compounce%29"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Wildcat (Frontier City)",
+    "url": "https://coasterpedia.net/wiki/Wildcat_%28Frontier_City%29"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "I8EMa5S6CJXd1sgPzPu_CA",
+  "generated_at": "2026-11-30T00:23:38+00:00"
+ }
+}
