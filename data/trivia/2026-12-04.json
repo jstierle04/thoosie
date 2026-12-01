@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-04",
+ "answer": {
+  "name": "Iron Rattler",
+  "park": "Six Flags Fiesta Texas",
+  "page": "Iron Rattler (Six Flags Fiesta Texas)"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "This hybrid coaster stands 179 feet tall, reaches a top speed of 70 mph, and features 1 inversion."
+  },
+  {
+   "kind": "stats",
+   "text": "Manufactured by Rocky Mountain Construction, this hybrid attraction opened to the public in 2013."
+  },
+  {
+   "kind": "park",
+   "text": "Located in Texas, this coaster's layout interacts with surrounding cliffside terrain and neighboring park attractions."
+  },
+  {
+   "kind": "fact",
+   "text": "This coaster spends half of its course on top of the cliffs surrounding the park and features a 125-foot left-handed dive off the cliff face into a zero-g roll."
+  },
+  {
+   "kind": "name",
+   "text": "This coaster's name pairs a heavy metallic element with a venomous pit viper known for making a buzzing noise with its tail."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"179 ft\", \"speed\": \"70 mph\", \"inversions\": 1"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"RMC\", \"year\": 2013"
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "Iron Rattler is a [[Rocky Mountain Construction]] [[hybrid]] [[roller coaster]] located at [[Six Flags Fiesta Texas]] in San Antonio, Texas, USA."
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "The coaster spends half of its course on top of the cliffs surrounding the park, utilizing the [[Rattler (Six Flags Fiesta Texas)|Rattler's]] [[helix (element)|helix]] structure for the [[inversion]] and two [[over-banked curve]]s."
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "'''Iron Rattler''' is a [[Rocky Mountain Construction]] [[hybrid]] [[roller coaster]] located at [[Six Flags Fiesta Texas]] in San Antonio, Texas, USA."
+   }
+  ],
+  "sources": [
+   {
+    "name": "coasterpedia",
+    "title": "Iron Rattler (Six Flags Fiesta Texas)",
+    "url": "https://coasterpedia.net/wiki/Iron_Rattler_%28Six_Flags_Fiesta_Texas%29"
+   }
+  ],
+  "model": "gemini-3.6-flash",
+  "response_id": "P2AOa8vhEKSnmtkPhoOH2AU",
+  "generated_at": "2026-12-01T05:51:12+00:00"
+ }
+}
