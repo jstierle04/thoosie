@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-06",
+ "answer": {
+  "name": "Vortex",
+  "park": "Carowinds",
+  "page": "Vortex (Carowinds)"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "This coaster reaches top speeds of 50 mph and sends riders through 2 inversions after climbing a 90-foot lift hill."
+  },
+  {
+   "kind": "stats",
+   "text": "Built by renowned manufacturer Bolliger & Mabillard, this attraction welcomed its very first riders back in 1992."
+  },
+  {
+   "kind": "park",
+   "text": "You will find this steel thrill ride operating at a popular amusement park in Charlotte, North Carolina."
+  },
+  {
+   "kind": "fact",
+   "text": "Notable for being only the third coaster ever constructed by Bolliger & Mabillard, this stand-up coaster at Carowinds replaced a former miniature car attraction."
+  },
+  {
+   "kind": "name",
+   "text": "The name of this coaster refers to a rapidly spinning, powerful mass of air or liquid, like a swirling whirlpool or tornado."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"90 ft\", \"speed\": \"50 mph\", \"inversions\": 2"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"B&M\", \"year\": 1992"
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Vortex is a stand-up roller coaster located at Carowinds amusement park in Charlotte, North Carolina, United States."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Vortex was built a year before Paramount Parks (now Six Flags) purchased Carowinds and is situated on the former site of the Carolina Speedway miniature car attraction."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "On August 15, 1991, Carowinds announced that a new stand-up roller coaster would be added to the park in 1992 called Vortex."
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Vortex (Carowinds)",
+    "url": "https://en.wikipedia.org/wiki/Vortex_%28Carowinds%29"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Vortex (Carowinds)",
+    "url": "https://coasterpedia.net/wiki/Vortex_%28Carowinds%29"
+   }
+  ],
+  "model": "gemini-3.6-flash",
+  "response_id": "0tYQa62FJdWMkPIP582KuQ0",
+  "generated_at": "2026-12-03T02:45:48+00:00"
+ }
+}
