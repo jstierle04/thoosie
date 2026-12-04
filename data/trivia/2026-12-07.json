@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-07",
+ "answer": {
+  "name": "Goliath",
+  "park": "La Ronde",
+  "page": "Goliath (La Ronde)"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "This high-flying steel coaster reaches a top speed of 68 mph and climbs to a height of 175 feet without featuring a single inversion."
+  },
+  {
+   "kind": "stats",
+   "text": "This thrill ride made its public debut in 2006, designed by the renowned Swiss manufacturer B&M."
+  },
+  {
+   "kind": "park",
+   "text": "The coaster calls an amusement park in Montreal, Quebec, Canada its home."
+  },
+  {
+   "kind": "fact",
+   "text": "Upon its debut, it was the tallest and fastest roller coaster in Canada until Behemoth took both crowns in 2008."
+  },
+  {
+   "kind": "name",
+   "text": "The coaster shares its name with the biblical Philistine giant famously slain by David."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"175 ft\", \"speed\": \"68 mph\", \"inversions\": 0"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"B&M\", \"year\": 2006"
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Goliath is a steel roller coaster at La Ronde amusement park in Montreal, Quebec, Canada."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Goliath was the tallest and fastest roller coaster in Canada until it was surpassed by Behemoth (another Bolliger & Mabillard roller coaster), at Canada's Wonderland in 2008."
+   },
+   {
+    "source": "stats",
+    "quote": "\"name\": \"Goliath\""
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Goliath (La Ronde)",
+    "url": "https://en.wikipedia.org/wiki/Goliath_%28La_Ronde%29"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Goliath (La Ronde)",
+    "url": "https://coasterpedia.net/wiki/Goliath_%28La_Ronde%29"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "AUASa82nNIzQjdoP0KatkQw",
+  "generated_at": "2026-12-04T04:24:15+00:00"
+ }
+}

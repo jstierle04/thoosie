@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-05",
+ "answer": {
+  "name": "Karacho",
+  "park": "Erlebnispark Tripsdrill",
+  "page": "Karacho"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "Standing 98 feet tall, this thrill machine reaches a top speed of 56 mph and flips riders upside down 4 times."
+  },
+  {
+   "kind": "stats",
+   "text": "Manufactured by Gerstlauer, this steel coaster welcomed its first riders in 2013."
+  },
+  {
+   "kind": "park",
+   "text": "Thrill-seekers must travel to Germany to experience this high-speed coaster."
+  },
+  {
+   "kind": "fact",
+   "text": "Marking a major milestone, this ride was Gerstlauer's 50th roller coaster, built at the very same park where the company had installed their first-ever coaster."
+  },
+  {
+   "kind": "name",
+   "text": "Fitting for an exhilarating ride, its name comes from an informal German word for breakneck speed or high velocity."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"98 ft\""
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"Gerstlauer\""
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Karacho is a Gerstlauer steel roller coaster at Erlebnispark Tripsdrill, Germany designed by Imaginvest."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "The ride was Gerstlauer's 50th roller coaster, with Erlebnispark Tripsdrill also being the park where the company installed their first roller coaster."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Karacho is a Gerstlauer steel roller coaster at Erlebnispark Tripsdrill, Germany designed by Imaginvest."
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Karacho",
+    "url": "https://en.wikipedia.org/wiki/Karacho"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Karacho",
+    "url": "https://coasterpedia.net/wiki/Karacho"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "az8Sa6udLuDbm9cP0ffNmAc",
+  "generated_at": "2026-12-04T04:21:17+00:00"
+ }
+}
