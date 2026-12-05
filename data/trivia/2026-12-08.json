@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-08",
+ "answer": {
+  "name": "Steel Venom",
+  "park": "Valleyfair",
+  "page": "Steel Venom"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "This coaster launches riders to a top speed of 68 mph, reaching heights of 185 feet without including any inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "Engineered by Swiss manufacturer Intamin, this ride officially debuted in 2003."
+  },
+  {
+   "kind": "park",
+   "text": "Thrill-seekers can find this high-speed attraction located in the state of Minnesota."
+  },
+  {
+   "kind": "fact",
+   "text": "This inverted thrill ride holds the distinction of being both Valleyfair's and Minnesota's first and only launch coaster."
+  },
+  {
+   "kind": "name",
+   "text": "The ride's name pairs a heavy metal alloy with the toxic secretion of a poisonous snake or spider."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"185 ft\", \"speed\": \"68 mph\", \"inversions\": 0"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"Intamin\", \"year\": 2003"
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Steel Venom is an inverted launched roller coaster located at Valleyfair amusement park in Shakopee, Minnesota, United States."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "It is an Impulse Coaster model, compact by design, and is also both Valleyfair’s and Minnesota’s first and only launch coaster."
+   },
+   {
+    "source": "stats",
+    "quote": "\"name\": \"Steel Venom\""
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Steel Venom (Valleyfair)",
+    "url": "https://en.wikipedia.org/wiki/Steel_Venom_%28Valleyfair%29"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Steel Venom",
+    "url": "https://coasterpedia.net/wiki/Steel_Venom"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "EsITa-GBI4-J6tkP0cPM-Qg",
+  "generated_at": "2026-12-05T07:50:06+00:00"
+ }
+}
