@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-09",
+ "answer": {
+  "name": "Mystery Mine",
+  "park": "Dollywood",
+  "page": "Mystery Mine (Dollywood)"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "Riders on this coaster reach a top speed of 44 mph, climb to a height of 85 feet, and flip through 2 inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "This coaster was manufactured by Gerstlauer and opened to the public in 2007."
+  },
+  {
+   "kind": "park",
+   "text": "Thrill-seekers can track down this ride in the state of Tennessee."
+  },
+  {
+   "kind": "fact",
+   "text": "At the time of its opening, this ride was the first Gerstlauer Euro-Fighter in the United States and featured the steepest drop of any coaster in North America."
+  },
+  {
+   "kind": "name",
+   "text": "The alliterative name of this ride evokes an enigmatic or unexplained subterranean excavation site."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"85 ft\", \"speed\": \"44 mph\", \"inversions\": 2"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"Gerstlauer\", \"year\": 2007"
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Mystery Mine is a steel roller coaster located at Dollywood amusement park in Pigeon Forge, Tennessee."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "It was the first Gerstlauer Euro-Fighter installation in the United States and had the steepest drop of any coaster in North America at the time of its opening."
+   },
+   {
+    "source": "stats",
+    "quote": "\"name\": \"Mystery Mine\""
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Mystery Mine",
+    "url": "https://en.wikipedia.org/wiki/Mystery_Mine"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Mystery Mine (Dollywood)",
+    "url": "https://coasterpedia.net/wiki/Mystery_Mine_%28Dollywood%29"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "SqcUa4fGNryujMcPvcHxgQw",
+  "generated_at": "2026-12-06T00:09:41+00:00"
+ }
+}
