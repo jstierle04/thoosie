@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-10",
+ "answer": {
+  "name": "Wind Chaser",
+  "park": "Kentucky Kingdom",
+  "page": "Wind Chaser"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "Standing 100 feet tall, this coaster hits top speeds of 52 mph and features 2 inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "Manufactured by Rocky Mountain Construction (RMC), this thrilling attraction officially opened in 2016."
+  },
+  {
+   "kind": "park",
+   "text": "Located in Kentucky, this coaster resides in a park that introduced the Discovery Meadow themed section in 2025."
+  },
+  {
+   "kind": "fact",
+   "text": "This ride was nominated for Best New Ride of 2016 in Amusement Today's Golden Ticket Awards, placing second behind Dollywood's Lightning Rod."
+  },
+  {
+   "kind": "name",
+   "text": "If you spend your time pursuing powerful air currents across the sky, your title sounds just like the name of this attraction."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"100 ft\", \"speed\": \"52 mph\", \"inversions\": 2"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"RMC\", \"year\": 2016"
+   },
+   {
+    "source": "wikipedia",
+    "quote": "For the 2025 season, the area around Storm Chaser was converted into a new themed area, Discovery Meadow, prompting the ride's renaming and retheming to Wind Chaser."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "It was nominated for Best New Ride of 2016 in Amusement Today's Golden Ticket Awards, placing second behind Dollywood's Lightning Rod, another ride built by RMC."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "For the 2025 season, the area around Storm Chaser was converted into a new themed area, Discovery Meadow, prompting the ride's renaming and retheming to Wind Chaser."
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Wind Chaser",
+    "url": "https://en.wikipedia.org/wiki/Wind_Chaser"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Wind Chaser",
+    "url": "https://coasterpedia.net/wiki/Wind_Chaser"
+   }
+  ],
+  "model": "gemini-3.6-flash",
+  "response_id": "O3MWa83lMvm2xdIP8_uecA",
+  "generated_at": "2026-12-07T08:55:45+00:00"
+ }
+}
