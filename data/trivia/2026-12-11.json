@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-11",
+ "answer": {
+  "name": "Gemini",
+  "park": "Cedar Point",
+  "page": "Gemini"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "Standing 125 feet tall with 0 inversions, this thrill ride reaches top speeds of 60 mph."
+  },
+  {
+   "kind": "stats",
+   "text": "Built by coaster manufacturer Arrow, this ride made its grand debut in 1978."
+  },
+  {
+   "kind": "park",
+   "text": "You can find this classic coaster along the midways of an iconic park in Ohio."
+  },
+  {
+   "kind": "fact",
+   "text": "When it opened at Cedar Point in June 1978, this hybrid ride was claimed to be one of the tallest, fastest, and steepest roller coasters in the world."
+  },
+  {
+   "kind": "name",
+   "text": "This coaster's name means twin, fitting for a twin-tracked ride built for racing trains."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"125 ft\", \"speed\": \"60 mph\", \"inversions\": 0"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"Arrow\", \"year\": 1978"
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "Gemini is a steel twin hybrid roller coaster located at Cedar Point in Sandusky, Ohio, USA."
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "When the ride opened in June 1978, it was one of the tallest, fastest, and steepest roller coasters in the world."
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "Gemini is a steel twin hybrid roller coaster located at Cedar Point in Sandusky, Ohio, USA."
+   }
+  ],
+  "sources": [
+   {
+    "name": "coasterpedia",
+    "title": "Gemini",
+    "url": "https://coasterpedia.net/wiki/Gemini"
+   }
+  ],
+  "model": "gemini-3.6-flash",
+  "response_id": "LOMXa7zzB7-E1sgPpJvkkQM",
+  "generated_at": "2026-12-08T11:00:21+00:00"
+ }
+}
