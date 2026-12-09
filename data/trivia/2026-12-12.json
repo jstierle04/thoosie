@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-12",
+ "answer": {
+  "name": "Maxx Force",
+  "park": "Six Flags Great America",
+  "page": "Maxx Force"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "This high-octane coaster reaches a top speed of 78 mph, stands 175 feet tall, and flips riders through 5 inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "Manufactured by S&S, this coaster officially opened to the public in 2019."
+  },
+  {
+   "kind": "park",
+   "text": "Riders can experience this rapid thrill machine at a park located in the state of Illinois."
+  },
+  {
+   "kind": "fact",
+   "text": "Upon opening, this coaster boasted the fastest acceleration in North America, blasting riders from 0 to 78 mph in a blistering 1.8 seconds."
+  },
+  {
+   "kind": "name",
+   "text": "The ride's two-word moniker sounds like exerting physical strength or power to the absolute upper limit, complete with a stylistic doubled letter."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "height: \"175 ft\", speed: \"78 mph\", inversions: 5"
+   },
+   {
+    "source": "stats",
+    "quote": "maker: \"S&S\", year: 2019"
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Maxx Force is a launched steel roller coaster at Six Flags Great America in Gurnee, Illinois, United States."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "It is marketed as having the quickest acceleration in North America at 0 to 78 mph (126 km/h) in 1.8 seconds and the fastest inversion in the world at 60 mph (97 km/h)."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Maxx Force is a launched steel roller coaster at Six Flags Great America in Gurnee, Illinois, United States."
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Maxx Force",
+    "url": "https://en.wikipedia.org/wiki/Maxx_Force"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Maxx Force",
+    "url": "https://coasterpedia.net/wiki/Maxx_Force"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "zjoZa_-gE9-RytMPl87D8Ac",
+  "generated_at": "2026-12-09T11:29:38+00:00"
+ }
+}
