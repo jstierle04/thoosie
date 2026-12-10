@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-13",
+ "answer": {
+  "name": "Blue Hawk",
+  "park": "Six Flags Over Georgia",
+  "page": "Blue Hawk"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "Standing 122 feet tall, this thrilling roller coaster reaches speeds of 52 mph while turning riders upside down 5 times."
+  },
+  {
+   "kind": "stats",
+   "text": "Manufactured by Vekoma, this steel coaster welcomed its first riders in 1992."
+  },
+  {
+   "kind": "park",
+   "text": "You can find this attraction soaring above a major theme park located in the state of Georgia."
+  },
+  {
+   "kind": "fact",
+   "text": "Built partially over a lake, this coaster notably features one of only two butterfly inversion elements in the world."
+  },
+  {
+   "kind": "name",
+   "text": "This coaster shares its name with a sharp-eyed predatory bird of prey painted the color of the clear daytime sky."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [
+   "Clue 4: its evidence quote isn't found word for word in the coasterpedia source."
+  ],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "height: 122 ft, speed: 52 mph, inversions: 5"
+   },
+   {
+    "source": "stats",
+    "quote": "maker: Vekoma, type: Steel, year: 1992"
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "Blue Hawk, formerly Ninja, is a steel roller coaster located at Six Flags Over Georgia in Austell, Georgia, USA."
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "Blue Hawk has a compact layout that features five inversions, one of only two butterfly elements in the world, and several headchoppers. It is built partially over a lake."
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "On May 17, 2016, Six Flags Over Georgia announced that Ninja would be renamed to Blue Hawk."
+   }
+  ],
+  "sources": [
+   {
+    "name": "coasterpedia",
+    "title": "Blue Hawk",
+    "url": "https://coasterpedia.net/wiki/Blue_Hawk"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "Bhcaa-XIEMOz0PEPhrvpwQg",
+  "generated_at": "2026-12-10T03:06:30+00:00"
+ }
+}
