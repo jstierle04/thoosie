@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-14",
+ "answer": {
+  "name": "American Eagle",
+  "park": "Six Flags Great America",
+  "page": "American Eagle"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "This towering wooden ride reaches a top speed of 66 mph, features a height of 127 feet, and includes zero inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "Manufactured by Intamin, this classic wooden coaster first opened to park guests back in 1981."
+  },
+  {
+   "kind": "park",
+   "text": "Riders can find this soaring racing coaster operating in the Midwestern state of Illinois."
+  },
+  {
+   "kind": "fact",
+   "text": "While the manufacturer is renowned today for massive steel hypercoasters, this attraction holds the distinction of being the first wooden coaster Intamin ever produced."
+  },
+  {
+   "kind": "name",
+   "text": "This coaster shares its name with the majestic bald bird of prey that serves as the national emblem of the United States."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"127 ft\", \"speed\": \"66 mph\", \"inversions\": 0"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"Intamin\", \"year\": 1981"
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "American Eagle is a twin wooden roller coaster located at Six Flags Great America in Gurnee, Illinois, USA."
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "It is the second roller coaster from Intamin and the company's first wooden coaster."
+   },
+   {
+    "source": "stats",
+    "quote": "\"name\": \"American Eagle\""
+   }
+  ],
+  "sources": [
+   {
+    "name": "coasterpedia",
+    "title": "American Eagle",
+    "url": "https://coasterpedia.net/wiki/American_Eagle"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "br8ba6SUCNmD1sgP4M_-mAk",
+  "generated_at": "2026-12-11T09:17:05+00:00"
+ }
+}
