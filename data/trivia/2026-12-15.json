@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-15",
+ "answer": {
+  "name": "Superman Ultimate Flight",
+  "park": "Six Flags Great America",
+  "page": "Superman Ultimate Flight (Six Flags Great America)"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "This coaster climbs to a height of 106 feet, reaches a top speed of 51 mph, and features 1 inversion."
+  },
+  {
+   "kind": "stats",
+   "text": "Built by Swiss manufacturer B&M, this coaster officially opened to guests in 2003."
+  },
+  {
+   "kind": "park",
+   "text": "You can take a ride on this soaring attraction in the state of Illinois."
+  },
+  {
+   "kind": "fact",
+   "text": "The park originally planned to remove Whizzer to build this coaster, but furious fan backlash convinced them to spare that ride and replace ShockWave instead."
+  },
+  {
+   "kind": "name",
+   "text": "The attraction's name promises the definitive soaring journey of an extraordinary, super-powered man."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [
+   "Clue 4: its evidence quote isn't found word for word in the coasterpedia source."
+  ],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"106 ft\", \"speed\": \"51 mph\", \"inversions\": 1"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"B&M\", \"year\": 2003"
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "Superman Ultimate Flight is a steel flying roller coaster located at Six Flags Great America in Gurnee, Illinois, USA."
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "When the park announced the removal of Whizzer that summer, park fans were furious. So Six Flags changed their minds and Whizzer stayed open. In September 2002, the park announced that ShockWave would not reopen for the 2003 season."
+   },
+   {
+    "source": "stats",
+    "quote": "\"name\": \"Superman Ultimate Flight\""
+   }
+  ],
+  "sources": [
+   {
+    "name": "coasterpedia",
+    "title": "Superman Ultimate Flight (Six Flags Great America)",
+    "url": "https://coasterpedia.net/wiki/Superman_Ultimate_Flight_%28Six_Flags_Great_America%29"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "FbMca4_kIprmytMPnurU4Qw",
+  "generated_at": "2026-12-12T02:36:36+00:00"
+ }
+}
