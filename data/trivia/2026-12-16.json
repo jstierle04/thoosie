@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-16",
+ "answer": {
+  "name": "Ghoster Coaster",
+  "park": "Canada's Wonderland",
+  "page": "Ghoster Coaster (Canada's Wonderland)"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "This family-friendly wooden ride reaches a top speed of 35 mph, climbs to a peak height of 41 feet, and contains zero inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "Designed by Curtis D. Summers, this junior coaster first took to the tracks in 1981."
+  },
+  {
+   "kind": "park",
+   "text": "This coaster is located in Canada, serving as one of the country's prominent park attractions in Ontario."
+  },
+  {
+   "kind": "fact",
+   "text": "The ride was previously honored with official ACE Coaster Classic status, though that designation was eventually rescinded following modifications."
+  },
+  {
+   "kind": "name",
+   "text": "The ride features a playful, rhyming title that pairs a spooky, haunting apparition with the second half of 'roller coaster.'"
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"41 ft\",\n \"speed\": \"35 mph\",\n \"inversions\": 0"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"Curtis D. Summers\",\n \"type\": \"Wood\",\n \"year\": 1981"
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "'''Ghoster Coaster''' (also known as '''Peanuts Ghoster Coaster''') is a [[wooden]] [[roller coaster]] located at [[Canada's Wonderland]] in Vaughan, Ontario, Canada."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Ghoster Coaster was awarded ACE Coaster Classic status, but that status has since been rescinded as a result of recent changes to the coaster."
+   },
+   {
+    "source": "stats",
+    "quote": "\"name\": \"Ghoster Coaster\""
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Ghoster Coaster (Canada's Wonderland)",
+    "url": "https://en.wikipedia.org/wiki/Ghoster_Coaster_%28Canada%27s_Wonderland%29"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Ghoster Coaster (Canada's Wonderland)",
+    "url": "https://coasterpedia.net/wiki/Ghoster_Coaster_%28Canada%27s_Wonderland%29"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "OUsea-7dE_2YuMYPw9ez0AQ",
+  "generated_at": "2026-12-13T07:37:56+00:00"
+ }
+}
