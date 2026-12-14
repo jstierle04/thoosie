@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-17",
+ "answer": {
+  "name": "Phoenix",
+  "park": "Knoebels Amusement Resort",
+  "page": "Phoenix (Knoebels Amusement Resort)"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "This coaster climbs to a height of 78 feet, reaches a top speed of 45 mph, and has no inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "Manufactured by PTC, this ride opened at its present-day park in 1985."
+  },
+  {
+   "kind": "park",
+   "text": "Riders flock to central Pennsylvania to experience this legendary wooden coaster."
+  },
+  {
+   "kind": "fact",
+   "text": "When the coaster was dismantled to be relocated, crews had to number and catalog every single wooden board on site because no blueprints existed."
+  },
+  {
+   "kind": "name",
+   "text": "This ride takes its name from the legendary mythical bird famous for rising reborn from its own ashes."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"78 ft\", \"speed\": \"45 mph\", \"inversions\": 0,"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"PTC\", \"year\": 1985,"
+   },
+   {
+    "source": "wikipedia",
+    "quote": "It was moved to its current location in central Pennsylvania in 1985."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "As there were no blueprints to work with, each individual board was numbered and cataloged on site."
+   },
+   {
+    "source": "stats",
+    "quote": "\"name\": \"Phoenix\","
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Phoenix (roller coaster)",
+    "url": "https://en.wikipedia.org/wiki/Phoenix_%28roller_coaster%29"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Phoenix (Knoebels Amusement Resort)",
+    "url": "https://coasterpedia.net/wiki/Phoenix_%28Knoebels_Amusement_Resort%29"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "sj4fa-mCA5u739IPks244AQ",
+  "generated_at": "2026-12-14T00:56:55+00:00"
+ }
+}
