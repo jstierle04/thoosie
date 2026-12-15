@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-18",
+ "answer": {
+  "name": "The Loch Ness Monster",
+  "park": "Busch Gardens Williamsburg",
+  "page": "The Loch Ness Monster"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "This steel coaster reaches a top speed of 60 mph and stands 130 feet tall, featuring exactly two inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "Opening to the public in 1978, this attraction was a creation of the prolific designer Ron Toomer."
+  },
+  {
+   "kind": "park",
+   "text": "Located in Virginia, this ride anchors a park area themed after the highlands and misty moors of Scotland."
+  },
+  {
+   "kind": "fact",
+   "text": "This ride's signature feature is its pair of interlocking vertical loops, a design choice shared with only one other full-circuit coaster in history."
+  },
+  {
+   "kind": "name",
+   "text": "The name of this attraction refers to a legendary, elusive creature said to reside in the deep, murky waters of a specific Scottish lake."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [
+   "Clue 4: its evidence quote isn't found word for word in the coasterpedia source."
+  ],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"130 ft\", \"speed\": \"60 mph\", \"inversions\": 2"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"Ron Toomer\", \"year\": 1978"
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "The Loch Ness Monster is a steel roller coaster located at Busch Gardens Williamsburg in Williamsburg, Virginia, USA... section = Scotland"
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "It is the first of two full-circuit roller coasters featuring interlocking loops, with the other being the now defunct Orient Express (Worlds of Fun) in Missouri."
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "The Loch Ness Monster"
+   }
+  ],
+  "sources": [
+   {
+    "name": "coasterpedia",
+    "title": "The Loch Ness Monster",
+    "url": "https://coasterpedia.net/wiki/The_Loch_Ness_Monster"
+   }
+  ],
+  "model": "gemini-3-flash-preview",
+  "response_id": "fl0ha9rXIZbI0_gPvuOKwAw",
+  "generated_at": "2026-12-15T15:33:15+00:00"
+ }
+}
