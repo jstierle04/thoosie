@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-19",
+ "answer": {
+  "name": "Coaster Through the Clouds",
+  "park": "Nanchang Sunac Land",
+  "page": "Coaster Through the Clouds"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "Standing an impressive 243 feet tall, this speed machine races along its track at 85 mph with no inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "Designed and built by Swiss manufacturer Intamin, this mega coaster welcomed its first riders in 2016."
+  },
+  {
+   "kind": "park",
+   "text": "This coaster is located at a theme park in Jiangxi province, China."
+  },
+  {
+   "kind": "fact",
+   "text": "At the time of its opening, this ride took the crown as both the tallest and the fastest roller coaster in China."
+  },
+  {
+   "kind": "name",
+   "text": "The name of this ride evokes a soaring voyage directly through the fluffy white vapor formations of the sky."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "height: 243 ft, speed: 85 mph, inversions: 0"
+   },
+   {
+    "source": "stats",
+    "quote": "maker: Intamin, year: 2016"
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "Coaster Though the Clouds is steel roller coaster located at Nanchang Sunac Land in Xinjian, Nanchang, Jiangxi, China."
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "It is currently the tallest and fastest roller coaster in China."
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "|name = Coaster Through the Clouds"
+   }
+  ],
+  "sources": [
+   {
+    "name": "coasterpedia",
+    "title": "Coaster Through the Clouds",
+    "url": "https://coasterpedia.net/wiki/Coaster_Through_the_Clouds"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "lk0ia9-iHvXCxdIP0cqnoAw",
+  "generated_at": "2026-12-16T08:39:38+00:00"
+ }
+}
