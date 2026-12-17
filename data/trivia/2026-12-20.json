@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-20",
+ "answer": {
+  "name": "Verbolten",
+  "park": "Busch Gardens Williamsburg",
+  "page": "Verbolten"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "This coaster reaches a top speed of 53 mph, peaks at 88 feet tall, and does not feature any inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "Built by the German manufacturer Zierer, this family-friendly steel ride first opened to guests in 2012."
+  },
+  {
+   "kind": "park",
+   "text": "You'll find this attraction in Virginia, tucked inside a European-themed park's Oktoberfest section."
+  },
+  {
+   "kind": "fact",
+   "text": "Deep inside a pitch-black show building, the track itself suddenly drops riders 18 feet vertically in a surprising free-fall element."
+  },
+  {
+   "kind": "name",
+   "text": "The ride's name is an electrified portmanteau and pun on the German word meaning \"forbidden.\""
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "height: 88 ft, speed: 53 mph, inversions: 0"
+   },
+   {
+    "source": "stats",
+    "quote": "maker: Zierer, type: Steel, year: 2012"
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Verbolten is a steel launched roller coaster located at Busch Gardens Williamsburg in Williamsburg, Virginia, United States."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "After the train stops for a few moments on a pitch black section of track, magnets suspending the train release, quickly dropping riders 18 feet (5.5 m) vertically while they remain facing horizontally."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "\"Verbolten\" is a play on words of the German word verboten, which translates to \"forbidden\" in English."
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Verbolten",
+    "url": "https://en.wikipedia.org/wiki/Verbolten"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Verbolten",
+    "url": "https://coasterpedia.net/wiki/Verbolten"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "Iz8ja8wf1a24xg-Q7OmICg",
+  "generated_at": "2026-12-17T01:47:26+00:00"
+ }
+}
