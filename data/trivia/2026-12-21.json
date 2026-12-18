@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-21",
+ "answer": {
+  "name": "Gold Striker",
+  "park": "California's Great America",
+  "page": "Gold Striker"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "This wooden coaster stands 108 feet tall, reaches a top speed of 54 mph, and features zero inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "Crafted by Great Coasters International, this twister layout made its official debut in 2013."
+  },
+  {
+   "kind": "park",
+   "text": "You'll find this coaster operating in California, where its theme pays homage to the state's historic Gold Rush."
+  },
+  {
+   "kind": "fact",
+   "text": "Just a month after opening, this ride was briefly shut down because screams from passengers exceeded local noise limits at an office building 500 feet away."
+  },
+  {
+   "kind": "name",
+   "text": "The ride shares its name with the idea of a lucky 19th-century prospector who hits a rich vein of precious yellow ore."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "height: 108 ft, speed: 54 mph, inversions: 0"
+   },
+   {
+    "source": "stats",
+    "quote": "maker: GCI, year: 2013"
+   },
+   {
+    "source": "wikipedia",
+    "quote": "The roller coaster takes on the theme of the Old West and references the California Gold Rush of the 19th century."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "On July 1, 2013, Gold Striker was temporarily closed due to noise complaints. According to park management, the high thrill of the ride caused screaming passengers to slightly exceed city standards. Audio technicians had tested the sound levels at an office building located about 500 feet (150 m) away from the park at 4555 Great America Parkway and found them to be slightly above permitted levels."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "The roller coaster takes on the theme of the Old West and references the California Gold Rush of the 19th century."
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Gold Striker",
+    "url": "https://en.wikipedia.org/wiki/Gold_Striker"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Gold Striker",
+    "url": "https://coasterpedia.net/wiki/Gold_Striker"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "J8Qka5WmJrLBxdIP4PKToA0",
+  "generated_at": "2026-12-18T05:28:55+00:00"
+ }
+}
