@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-23",
+ "answer": {
+  "name": "Thunderation",
+  "park": "Silver Dollar City",
+  "page": "Thunderation"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "Reaching a top speed of 48 mph, this coaster stands 81 feet tall and navigates its course with zero inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "This coaster was built by manufacturer Arrow and welcomed its first riders in 1993."
+  },
+  {
+   "kind": "park",
+   "text": "Riders can experience this runaway mine train at an amusement park located in Branson, Missouri."
+  },
+  {
+   "kind": "fact",
+   "text": "For many years, this coaster offered a backward ride experience: the third and fifth cars of each train originally faced in reverse until after the 2010 season."
+  },
+  {
+   "kind": "name",
+   "text": "To fit the attraction's mining theme, ride signs capitalize specific letters in the middle of its name to highlight a hidden reference to TNT."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"81 ft\", \"speed\": \"48 mph\", \"inversions\": 0"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"Arrow\", \"year\": 1993"
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Thunderation is a steel mine train roller coaster located at Silver Dollar City in Branson, Missouri."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Originally, the third and fifth cars of each roller coaster train faced backward, but they were repositioned to face forward sometime after the 2010 season."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "On some ride signs, the name is stylized as \"ThuNderaTion\", a reference to TNT to coincide with the ride's mining theme."
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Thunderation",
+    "url": "https://en.wikipedia.org/wiki/Thunderation"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Thunderation",
+    "url": "https://coasterpedia.net/wiki/Thunderation"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "m2Ena-W-G6fCytMP5sXtMQ",
+  "generated_at": "2026-12-20T05:05:18+00:00"
+ }
+}
