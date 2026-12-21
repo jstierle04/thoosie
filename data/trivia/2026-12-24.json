@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-24",
+ "answer": {
+  "name": "Jack Rabbit",
+  "park": "Kennywood",
+  "page": "Jack Rabbit (Kennywood)"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "Standing just 40 feet tall, this coaster hits a top speed of 45 mph and features zero inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "Constructed by builder Charlie Mach, this vintage ride first opened to the public in 1920."
+  },
+  {
+   "kind": "park",
+   "text": "Thrill-seekers can find this historic attraction operating in the state of Pennsylvania."
+  },
+  {
+   "kind": "fact",
+   "text": "Tying as the fifth oldest operating roller coaster in the world, this classic ride was officially designated a Roller Coaster Landmark by American Coaster Enthusiasts."
+  },
+  {
+   "kind": "name",
+   "text": "This coaster shares its name with a swift, long-eared North American hare famous for its bounding leaps."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"40 ft\", \"speed\": \"45 mph\", \"inversions\": 0"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"Charlie Mach\", \"year\": 1920"
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "Jack Rabbit is a wooden terrain roller coaster located at Kennywood in West Mifflin, Pennsylvania, USA."
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "On June 21, 2010, during Coaster Con XXXIII, the ride was officially recognized as a Roller Coaster Landmark by American Coaster Enthusiasts."
+   },
+   {
+    "source": "stats",
+    "quote": "\"name\": \"Jack Rabbit\""
+   }
+  ],
+  "sources": [
+   {
+    "name": "coasterpedia",
+    "title": "Jack Rabbit (Kennywood)",
+    "url": "https://coasterpedia.net/wiki/Jack_Rabbit_%28Kennywood%29"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "ynIoa6G8Fcm6n88P6s29gQg",
+  "generated_at": "2026-12-21T00:29:22+00:00"
+ }
+}
