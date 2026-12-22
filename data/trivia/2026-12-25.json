@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-25",
+ "answer": {
+  "name": "Behemoth",
+  "park": "Canada's Wonderland",
+  "page": "Behemoth"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "This massive thrill ride reaches a top speed of 77 mph and stands 230 feet tall without any inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "Designed by the Swiss manufacturers Bolliger & Mabillard, this steel giant first opened to the public in 2008."
+  },
+  {
+   "kind": "park",
+   "text": "Located in Canada, this park rates the ride as a \"double black diamond\" for its high speeds and rapid elevation changes."
+  },
+  {
+   "kind": "fact",
+   "text": "This hyper coaster at Canada's Wonderland was the first of its kind to feature a prototype V-shaped staggered seating arrangement to ensure an unobstructed view for every rider."
+  },
+  {
+   "kind": "name",
+   "text": "The name of this coaster refers to a legendary, monstrous creature of gargantuan proportions."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"230 ft\", \"speed\": \"77 mph\", \"inversions\": 0"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"B&M\", \"year\": 2008"
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Behemoth is rated a five out of five (double black diamond) according to Wonderland's Attraction Rating System. This rating specifies that the ride will have \"high speeds and/or heights, aggressive and unexpected forces and rapid directional or elevation change.\""
+   },
+   {
+    "source": "wikipedia",
+    "quote": "The ride features a prototype seating arrangement to ensure an unobstructed view for every rider – a first for a roller coaster of this type."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Behemoth is a steel roller coaster located at Canada's Wonderland in Vaughan, Ontario."
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Behemoth (roller coaster)",
+    "url": "https://en.wikipedia.org/wiki/Behemoth_%28roller_coaster%29"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Behemoth",
+    "url": "https://coasterpedia.net/wiki/Behemoth"
+   }
+  ],
+  "model": "gemini-3-flash-preview",
+  "response_id": "AE8qa_zTApWw5NoPzM7o8Qs",
+  "generated_at": "2026-12-22T10:20:55+00:00"
+ }
+}
