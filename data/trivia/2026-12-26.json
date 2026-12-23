@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-26",
+ "answer": {
+  "name": "Superman Ultimate Flight",
+  "park": "Six Flags Discovery Kingdom",
+  "page": "Superman Ultimate Flight (Six Flags Discovery Kingdom)"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "This compact thrill machine reaches a top speed of 62 mph, climbs to a height of 150 feet, and turns riders upside down with a single inversion."
+  },
+  {
+   "kind": "stats",
+   "text": "Built by manufacturer Premier Rides, this high-thrill coaster welcomed its first riders in 2012."
+  },
+  {
+   "kind": "park",
+   "text": "You can experience this roller coaster at an amusement park located in California."
+  },
+  {
+   "kind": "fact",
+   "text": "This ride holds the distinction of being the very first Premier Rides Sky Rocket II model ever installed."
+  },
+  {
+   "kind": "name",
+   "text": "The attraction's name refers to the definitive aerial journey taken by DC Comics' famous Man of Steel."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"150 ft\", \"speed\": \"62 mph\", \"inversions\": 1"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"Premier\", \"year\": 2012"
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "|state        = California"
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "The coaster opened on June 30, 2012 and is the first [[Sky Rocket II (Premier Rides product)|Sky Rocket II]] installation from [[Premier Rides]]."
+   },
+   {
+    "source": "stats",
+    "quote": "\"name\": \"Superman Ultimate Flight\""
+   }
+  ],
+  "sources": [
+   {
+    "name": "coasterpedia",
+    "title": "Superman Ultimate Flight (Six Flags Discovery Kingdom)",
+    "url": "https://coasterpedia.net/wiki/Superman_Ultimate_Flight_%28Six_Flags_Discovery_Kingdom%29"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "_CIra9b2FqW3m9cPp7nSsQM",
+  "generated_at": "2026-12-23T01:26:35+00:00"
+ }
+}
