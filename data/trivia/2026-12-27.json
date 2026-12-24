@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-27",
+ "answer": {
+  "name": "Banshee",
+  "park": "Kings Island",
+  "page": "Banshee"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "Riders on this coaster soar to heights of 167 feet, reach a top speed of 68 mph, and flip through 7 inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "This coaster made its public debut in 2014 and was designed by manufacturer B&M."
+  },
+  {
+   "kind": "park",
+   "text": "This coaster can be found thrilling guests in the state of Ohio."
+  },
+  {
+   "kind": "fact",
+   "text": "Spanning 4,124 feet of track, this ride became the longest inverted roller coaster in the world when it opened."
+  },
+  {
+   "kind": "name",
+   "text": "This coaster takes its name from a mythological female spirit."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "height: 167 ft, speed: 68 mph, inversions: 7"
+   },
+   {
+    "source": "stats",
+    "quote": "maker: B&M, year: 2014"
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Banshee is an inverted roller coaster located at Kings Island amusement park in Mason, Ohio, United States."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "With a length of 4,124 feet (1,257 m), the ride became the longest inverted roller coaster in the world when it opened in 2014."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "As the name suggests, the ride is themed after the mythological female spirit of the same name."
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Banshee (roller coaster)",
+    "url": "https://en.wikipedia.org/wiki/Banshee_%28roller_coaster%29"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Banshee",
+    "url": "https://coasterpedia.net/wiki/Banshee"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "LHYsa8GWG6LXm9cP657ZsQY",
+  "generated_at": "2026-12-24T01:38:07+00:00"
+ }
+}
