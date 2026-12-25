@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-28",
+ "answer": {
+  "name": "Outlaw Run",
+  "park": "Silver Dollar City",
+  "page": "Outlaw Run"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "Featuring a 107-foot lift hill, this wooden coaster reaches a blistering top speed of 68 mph and flips riders upside down across 3 inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "This coaster first opened to the public in 2013 as a groundbreaking creation from Rocky Mountain Construction."
+  },
+  {
+   "kind": "park",
+   "text": "This coaster is located in the scenic Ozark Mountains of Missouri."
+  },
+  {
+   "kind": "fact",
+   "text": "Making industry history upon its debut, this ride was both the manufacturer's first ground-up wooden coaster and the first wooden roller coaster ever to feature multiple inversions."
+  },
+  {
+   "kind": "name",
+   "text": "The name of this ride evokes a Wild West criminal or bandit making a desperate dash to escape."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "height: 107 ft, speed: 68 mph, inversions: 3"
+   },
+   {
+    "source": "stats",
+    "quote": "maker: RMC, year: 2013"
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Outlaw Run is a wooden roller coaster located at Silver Dollar City in Branson, Missouri."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Designed by Alan Schilke, Outlaw Run is the first wooden roller coaster manufactured by Rocky Mountain Construction (RMC) and became the first wooden coaster with multiple inversions."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "According to the ride's storyline, stagecoaches depart daily heading west, where they are intercepted by outlaws who want to steal from them."
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Outlaw Run",
+    "url": "https://en.wikipedia.org/wiki/Outlaw_Run"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Outlaw Run",
+    "url": "https://coasterpedia.net/wiki/Outlaw_Run"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "O8Uta5LTNrTNm9cP-6L7iAs",
+  "generated_at": "2026-12-25T01:25:37+00:00"
+ }
+}
