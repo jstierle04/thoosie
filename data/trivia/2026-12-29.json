@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-29",
+ "answer": {
+  "name": "Flashback",
+  "park": "Six Flags New England",
+  "page": "Flashback (Six Flags New England)"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "Standing 116 feet tall, this coaster hits a top speed of 47 mph and flips riders through 6 inversions during its run."
+  },
+  {
+   "kind": "stats",
+   "text": "Built by Dutch manufacturer Vekoma, this coaster opened to park guests in 2000."
+  },
+  {
+   "kind": "park",
+   "text": "You will find this roller coaster in the state of Massachusetts."
+  },
+  {
+   "kind": "fact",
+   "text": "This steel shuttle roller coaster thrills visitors in the North End section of Six Flags New England."
+  },
+  {
+   "kind": "name",
+   "text": "This ride shares its name with a sudden, vivid memory of a past event, or a narrative device that shifts the story to an earlier time."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"116 ft\", \"speed\": \"47 mph\", \"inversions\": 6"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"Vekoma\", \"year\": 2000"
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "Flashback is a steel shuttle roller coaster currently located at Six Flags New England in Agawam, Massachusetts, USA."
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "Flashback is a steel shuttle roller coaster currently located at Six Flags New England in Agawam, Massachusetts, USA."
+   },
+   {
+    "source": "stats",
+    "quote": "\"name\": \"Flashback\""
+   }
+  ],
+  "sources": [
+   {
+    "name": "coasterpedia",
+    "title": "Flashback (Six Flags New England)",
+    "url": "https://coasterpedia.net/wiki/Flashback_%28Six_Flags_New_England%29"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "axQva-SqCrvUm9cP8867qA8",
+  "generated_at": "2026-12-26T01:12:47+00:00"
+ }
+}
