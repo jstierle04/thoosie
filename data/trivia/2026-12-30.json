@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-30",
+ "answer": {
+  "name": "Steel Dragon 2000",
+  "park": "Nagashima Spa Land",
+  "page": "Steel Dragon 2000"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "Riders on this colossal ride reach an exhilarating top speed of 95 mph after dropping from a massive height of 318 feet, experiencing zero inversions along the way."
+  },
+  {
+   "kind": "stats",
+   "text": "This gargantuan coaster was built by manufacturer Morgan and officially opened to the public in the year 2000."
+  },
+  {
+   "kind": "park",
+   "text": "To take on this coaster, visitors must travel to Japan, where the ride is located in the country's Mie Prefecture."
+  },
+  {
+   "kind": "fact",
+   "text": "Upon its debut, this engineering marvel broke world records to become the tallest and fastest complete-circuit coaster, as well as the longest roller coaster in the world with over 8,100 feet of track."
+  },
+  {
+   "kind": "name",
+   "text": "The ride draws its name from Chinese astrology and the zodiac calendar, celebrating the mythical beast that represented its millennial debut year."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"318 ft\", \"speed\": \"95 mph\", \"inversions\": 0"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"Morgan\", \"year\": 2000"
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Steel Dragon 2000 (スチールドラゴン2000, Suchīru Doragon Nisen) is a steel roller coaster located at Nagashima Spa Land amusement park in Mie Prefecture, Japan."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "It broke several world records upon its debut, becoming the longest roller coaster in the world with a track length of 2,479 metres (8,133 ft), as well as the tallest and fastest complete-circuit coaster."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Its name derives from Chinese astrology and zodiac calendars in which the year 2000 represented the dragon."
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Steel Dragon 2000",
+    "url": "https://en.wikipedia.org/wiki/Steel_Dragon_2000"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Steel Dragon 2000",
+    "url": "https://coasterpedia.net/wiki/Steel_Dragon_2000"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "qaYwa7H0Hsynm9cP6pXn0Qg",
+  "generated_at": "2026-12-27T05:54:08+00:00"
+ }
+}
