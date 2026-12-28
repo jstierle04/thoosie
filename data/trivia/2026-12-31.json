@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-31",
+ "answer": {
+  "name": "Thunderhead",
+  "park": "Dollywood",
+  "page": "Thunderhead"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "Reaching a top speed of 54 mph, this wooden coaster stands 100 feet tall and packs a punch with zero inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "Manufactured by GCI, this wooden twister officially made its debut in 2004."
+  },
+  {
+   "kind": "park",
+   "text": "This coaster is located in the state of Tennessee, in the mountain town of Pigeon Forge."
+  },
+  {
+   "kind": "fact",
+   "text": "This ride made coaster history by becoming the very first roller coaster to feature a station fly-through."
+  },
+  {
+   "kind": "name",
+   "text": "Its name describes a rounded mass of cumulonimbus cloud that often signals an impending storm."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"100 ft\",\n \"speed\": \"54 mph\",\n \"inversions\": 0"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"GCI\",\n \"type\": \"Wood\",\n \"year\": 2004"
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Thunderhead is a wooden roller coaster located at Dollywood amusement park in Pigeon Forge, Tennessee."
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "It was the first roller coaster to feature a station fly through."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "A thunderhead is also a common name for a rounded mass of cumulus or cumulonimbus cloud that often appears before a thunderstorm."
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Thunderhead (roller coaster)",
+    "url": "https://en.wikipedia.org/wiki/Thunderhead_%28roller_coaster%29"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Thunderhead",
+    "url": "https://coasterpedia.net/wiki/Thunderhead"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "TbYxa87uGefiytMPqtO1sQI",
+  "generated_at": "2026-12-28T01:09:27+00:00"
+ }
+}
