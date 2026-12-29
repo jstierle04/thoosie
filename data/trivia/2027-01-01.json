@@ -1,0 +1,71 @@
+{
+ "date": "2027-01-01",
+ "answer": {
+  "name": "Goofy's Sky School",
+  "park": "Disney California Adventure Park",
+  "page": "Goofy's Sky School"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "This modest wild mouse roller coaster reaches a top speed of 27 mph, stands 55 feet tall, and features 0 inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "Manufactured by Mack Rides, this steel coaster originally welcomed its first riders in 2001."
+  },
+  {
+   "kind": "park",
+   "text": "This coaster is located at a major resort theme park in California."
+  },
+  {
+   "kind": "fact",
+   "text": "Inspired by a 1940 animated short film about learning to fly a glider, this ride guides guests through five step-by-step flight lessons on billboards throughout the track."
+  },
+  {
+   "kind": "name",
+   "text": "The ride's name implies you are enrolling in an airborne training academy taught by Disney's famously silly and clumsy character."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"55 ft\", \"speed\": \"27 mph\", \"inversions\": 0"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"Mack\", \"year\": 2001"
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Goofy's Sky School is a steel wild mouse roller coaster at the Paradise Gardens Park section of Disney California Adventure in Anaheim, California."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "The ride is based on Disney's 1940 short film Goofy's Glider."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Goofy is pictured on billboards throughout the ride teaching guests the step-by-step process of flying a plane:"
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Goofy's Sky School",
+    "url": "https://en.wikipedia.org/wiki/Goofy%27s_Sky_School"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Goofy's Sky School",
+    "url": "https://coasterpedia.net/wiki/Goofy%27s_Sky_School"
+   }
+  ],
+  "model": "gemini-3.6-flash",
+  "response_id": "jesza7LtGoGez7IPhejn4QI",
+  "generated_at": "2026-12-29T17:19:59+00:00"
+ }
+}
