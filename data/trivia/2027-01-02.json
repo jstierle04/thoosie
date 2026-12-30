@@ -1,0 +1,71 @@
+{
+ "date": "2027-01-02",
+ "answer": {
+  "name": "Batman The Ride",
+  "park": "Six Flags Over Georgia",
+  "page": "Batman The Ride (Six Flags Over Georgia)"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "Taking riders upside down 5 times, this coaster tops out at a speed of 50 mph and reaches a height of 105 feet."
+  },
+  {
+   "kind": "stats",
+   "text": "Designed by manufacturer B&M, this attraction originally welcomed its first riders in 1997."
+  },
+  {
+   "kind": "park",
+   "text": "This coaster can be found thrilling guests in the southeastern state of Georgia."
+  },
+  {
+   "kind": "fact",
+   "text": "When it was announced alongside a themed Gotham City section, this coaster represented the largest investment in 30 years for Six Flags Over Georgia."
+  },
+  {
+   "kind": "name",
+   "text": "This coaster shares its title with DC Comics' legendary Caped Crusader who watches over Gotham City."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"105 ft\", \"speed\": \"50 mph\", \"inversions\": 5"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"B&M\", \"year\": 1997"
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "Batman The Ride is a steel inverted roller coaster located at Six Flags Over Georgia in Austell, Georgia, USA."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Six Flags Over Georgia announced the ride in 1996 as part of a new Gotham City section, which became the largest investment in 30 years for the park."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Batman: The Ride is an inverted roller coaster based on the DC Comics character Batman and found at six Six Flags theme parks and at Mid America Adventure in the United States."
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Batman: The Ride",
+    "url": "https://en.wikipedia.org/wiki/Batman%3A_The_Ride"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Batman The Ride (Six Flags Over Georgia)",
+    "url": "https://coasterpedia.net/wiki/Batman_The_Ride_%28Six_Flags_Over_Georgia%29"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "j6U0a6CKKb2buMYP-_-v8Q0",
+  "generated_at": "2026-12-30T06:39:10+00:00"
+ }
+}
