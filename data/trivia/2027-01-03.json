@@ -1,0 +1,71 @@
+{
+ "date": "2027-01-03",
+ "answer": {
+  "name": "Tatsu",
+  "park": "Six Flags Magic Mountain",
+  "page": "Tatsu"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "This steel coaster towers at 170 feet tall, reaches a maximum speed of 62 mph, and flips riders through 4 inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "Crafted by renowned Swiss manufacturer Bolliger & Mabillard (B&M), this attraction made its grand opening in 2006."
+  },
+  {
+   "kind": "park",
+   "text": "Riders can find this massive attraction in California, located in the city of Valencia."
+  },
+  {
+   "kind": "fact",
+   "text": "This ride features the world's tallest pretzel loop as well as the only zero-gravity roll inversion found on any flying coaster model."
+  },
+  {
+   "kind": "name",
+   "text": "If you translate the title of this coaster from Japanese into English, it means 'Flying Beast'."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"170 ft\", \"speed\": \"62 mph\", \"inversions\": 4"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"B&M\", \"year\": 2006"
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Tatsu is a flying roller coaster designed by Bolliger & Mabillard at the Six Flags Magic Mountain amusement park located in Valencia, California, United States."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Tatsu also features the world's tallest pretzel loop and the only zero-gravity roll inversion on a flying coaster model."
+   },
+   {
+    "source": "coasterpedia",
+    "quote": "Tatsu is a Japanese word that means \"Flying Beast\"."
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Tatsu",
+    "url": "https://en.wikipedia.org/wiki/Tatsu"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Tatsu",
+    "url": "https://coasterpedia.net/wiki/Tatsu"
+   }
+  ],
+  "model": "gemini-3.6-flash",
+  "response_id": "zvU1a_GUKpq739IPvYfacA",
+  "generated_at": "2026-12-31T06:27:49+00:00"
+ }
+}
