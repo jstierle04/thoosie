@@ -1,0 +1,71 @@
+{
+ "date": "2027-01-04",
+ "answer": {
+  "name": "Pantherian",
+  "park": "Kings Dominion",
+  "page": "Pantherian"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "This towering ride sends passengers flying at a blistering 90 mph from a height of 305 feet without any inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "Manufactured by Intamin, this intense steel coaster first opened to the public in 2010."
+  },
+  {
+   "kind": "park",
+   "text": "This coaster can be found in the state of Virginia, where its massive lift hill dominates the park's skyline."
+  },
+  {
+   "kind": "fact",
+   "text": "Reaching staggering heights, this ride made history as only the second giga coaster ever built in North America, following Millennium Force at Cedar Point."
+  },
+  {
+   "kind": "name",
+   "text": "The ride's name brings to mind a fierce, predatory big cat stalking through the jungle."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "\"height\": \"305 ft\", \"speed\": \"90 mph\", \"inversions\": 0"
+   },
+   {
+    "source": "stats",
+    "quote": "\"maker\": \"Intamin\", \"type\": \"Steel\", \"year\": 2010"
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Pantherian (originally known as Intimidator 305 and temporarily named Project 305 for the 2024 season) is a steel roller coaster located at Kings Dominion in Doswell, Virginia, United States."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Standing at 305 feet (93 m) tall and reaching speeds up to 90 mph (145 km/h), it is the second giga coaster to be built in North America, following Millennium Force at Cedar Point."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Later that year, Kings Dominion announced that the coaster would be rethemed and renamed \"Pantherian\"."
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Pantherian",
+    "url": "https://en.wikipedia.org/wiki/Pantherian"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Pantherian",
+    "url": "https://coasterpedia.net/wiki/Pantherian"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "Zk43a8uBHu-_qtsPoteqkQQ",
+  "generated_at": "2027-01-01T06:58:04+00:00"
+ }
+}
