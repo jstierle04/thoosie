@@ -1,0 +1,71 @@
+{
+ "date": "2027-01-05",
+ "answer": {
+  "name": "Big Bear Mountain",
+  "park": "Dollywood",
+  "page": "Big Bear Mountain"
+ },
+ "clues": [
+  {
+   "kind": "stats",
+   "text": "This coaster reaches a top speed of 48 mph, reaches a height of 66 feet, and features zero inversions."
+  },
+  {
+   "kind": "stats",
+   "text": "Manufactured by Vekoma, this steel coaster made its official debut in 2023."
+  },
+  {
+   "kind": "park",
+   "text": "To ride this attraction, you will need to plan a trip to a theme park in the state of Tennessee."
+  },
+  {
+   "kind": "fact",
+   "text": "Spanning 3,990 feet of track across six acres of land, this launched ride holds the title of the longest roller coaster at Dollywood."
+  },
+  {
+   "kind": "name",
+   "text": "The attraction's name evokes an elevated alpine summit named after a massive, formidable woodland predator."
+  }
+ ],
+ "review": {
+  "reviewed": false,
+  "warnings": [],
+  "evidence": [
+   {
+    "source": "stats",
+    "quote": "height: 66 ft, speed: 48 mph, inversions: 0"
+   },
+   {
+    "source": "stats",
+    "quote": "maker: Vekoma, year: 2023"
+   },
+   {
+    "source": "wikipedia",
+    "quote": "Big Bear Mountain is a launching steel roller coaster located at Dollywood in Pigeon Forge, Tennessee, United States."
+   },
+   {
+    "source": "wikipedia",
+    "quote": "The steel track for Big Bear Mountain encompasses 6 acres (2.4 ha) of land, with the track length totaling 3,990 feet (1,220 m), the longest in Dollywood, and the height of the roller coaster is 66 feet (20 m)."
+   },
+   {
+    "source": "stats",
+    "quote": "name: Big Bear Mountain"
+   }
+  ],
+  "sources": [
+   {
+    "name": "wikipedia",
+    "title": "Big Bear Mountain (roller coaster)",
+    "url": "https://en.wikipedia.org/wiki/Big_Bear_Mountain_%28roller_coaster%29"
+   },
+   {
+    "name": "coasterpedia",
+    "title": "Big Bear Mountain",
+    "url": "https://coasterpedia.net/wiki/Big_Bear_Mountain"
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "response_id": "g5c4a_nzF4aYqtsP_PCJqAE",
+  "generated_at": "2027-01-02T06:25:51+00:00"
+ }
+}
